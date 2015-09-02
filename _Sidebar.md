@@ -4,6 +4,6 @@
     * Getting the Twitter OAuth
 
 * How to use CATS
-    * Collecting tweets
+    * [Collecting tweets](https://github.com/CATS-Project/CATS/wiki/Collecting-tweets)
     * Analyzing tweets
     * Exporting results
