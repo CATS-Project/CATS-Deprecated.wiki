@@ -8,9 +8,7 @@ In the past few years, there has been a growing interest in analyzing Twitter da
 
 The problem with this method is that in order to have access to Twitter's API, and especially to collect a corpus with various filters (geolocation, keywords etc...), the programming knowledge required can be an obstacle to people who do not have that background. Moreover, we felt that the existing tools enabling to connect to Twitter's API were either not adapted to everyone, or too limited. Thus, the goal of CATS is to bridge that gap, and enable everyone to take advantage of this material, by providing an interface enabling to both collect, and analyze the tweets thanks to the ready-made tools that CATS provides.
 
-The advantage of CATS is that everything is web-based, meaning that the only thing needed to use it is an Internet connection; the performance of your computer will not be a problem. The other advantage is that the interface is not fixed, and will evolve with time in order to provide new features that will suit a greater number of people.
-
-CATS is meant to evolve with time. It will be regularly updated with the latest corpus analysis tools developed by the teams involved in the project. However, as nothing is perfect, CATS may not (yet) necessarily suit your needs, or may not enable you to do everything you would like to. Remember that it is just supposed to be a tool, and not an "all-in-one" solution. Thus, if you have questions regarding certain functions that you would like to see, feel free to contact us, as other people may be interested in it too, so the solution to your problem may be the solution to many people's problems. Again, the goal of CATS is to help as many people as possible, and raising questions or problems is the best way to improve it!
+The advantage of CATS is that everything is web-based, meaning that the only thing needed to use it is an Internet connection; the performance of your computer will not be a problem. The other advantage is that the interface is not fixed, and will evolve with time in order to provide new features that will suit a greater number of people. It will be regularly updated with the latest corpus analysis tools developed by the teams involved in the project. However, as nothing is perfect, CATS may not (yet) necessarily suit your needs, or may not enable you to do everything you would like to. Remember that it is just supposed to be a tool, and not an "all-in-one" solution. Thus, if you have questions regarding certain functions that you would like to see, feel free to contact us, as other people may be interested in it too, so the solution to your problem may be the solution to many people's problems. Again, the goal of CATS is to help as many people as possible, and raising questions or problems is the best way to improve it!
 
 # How to use CATS?
 
@@ -47,7 +45,29 @@ CATS is fairly easy to use, and we did our best to make it as user-friendly as p
 
 ### Tweet collection dashboard
 
-Collecting tweets is obviously the first thing you have to do before being able to carry out a study of any kind, and there are different ways of doing it with CATS. 
+Collecting tweets is obviously the first thing you have to do before being able to carry out a Twitter study of any kind, and there are different ways of doing it with CATS. This section will present the different parameters you can, and have to take into account when collecting a corpus. The screenshot below shows what the collection dashboard looks like:
+
+![](https://github.com/cipriantruica/CATS/blob/master/screenshots/tweet-collection-dashboard.png)
+
+On this dashboard, you can either choose to collect a new corpus or select a corpus collected previously. Each CATS user will be allocated their personal credentials giving access to a private account. Thus, the different corpora that you will collect with CATS will be accessible by no one else but you. 
+
+#### Duration
+
+Each corpus collection has to have a limited duration that you must specify in this field. If you are using a Lyon-2-hosted CATS, the collection time will be limited to a maximum of 30 days per collection in order to allow everyone to have a chance to use it, as mentioned earlier. If you are using a self-hosted version of CATS however, you will be free to collect for as long as you please. Note that specifying a duration for your collection is mandatory.
+
+### Collection filters
+
+Once a duration is chosen, you have to select certain filters you want to apply to your collection of tweets. This section will review the different filters available to you. The choice of filters will depend on what you wish to analyze in your analyses, and it is up to you to decide. For example, you may want to only collect tweets from a specific region, no matter the content of those tweets. Or you may want to collect tweets containing certain words which are key to your research. Finally, you may also want to focus on specific Twitter users, and collect all the tweets that this user tweeted. 
+Note that for the collection process, you can only apply one of those filters. Thus, you cannot collect tweets from a specific region AND containing specific words. What you can do however, if you absolutely need to combine those two aspects, is collect all the tweets from the region which is of interest to you, and then, when using the analysis dashboard, isolate only the tweets containing the words you are interested in. Do not hesitate to contact us if you are unsure of the methodology to adopt to combine several parameters in the most efficient way.
+
+#### Keyword filter
+
+
+#### Location filter
+
+
+#### User filter
+
 
 ### Tweet analysis dashboard
 
