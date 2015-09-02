@@ -26,17 +26,35 @@ https://twitter.com/signup
 
 Once you logged-in to your (newly created) Twitter account, the next thing you have to do is to create an application on the Twitter Developer Site at https://dev.twitter.com/apps. Once it is created, in your new application's options, you should see a tab called "Key and Access Tokens", on which you will see your "Consumer Key", and your "Consumer Secret"; these are the access tokens you will need to connect to Twitter's API with CATS. Keep them a secret, they should never be made publicly available.
 
-### Self-hosted (à revoir) CATS
+## What kind of CATS are there?
 
-### Lyon 2 hosted (à revoir) CATS
+Now that you have your consumer key and secret ready to use, you have to choose the kind of CATS you are going to use. As we mentioned earlier, there are at the moment two versions of CATS. One version which will be hosted by the servers of the university of Lyon 2, and one version which will be hosted by your own server. Why would you go through the trouble of hosting your own server running CATS you may ask? Because both versions of CATS do not have the same advantages, and both have some limitations that we will review in the next two sections. What you have to understand though, is that both versions of CATS will be using the same interface. In other words, if you want to go from a version of CATS hosted by Lyon to a version hosted by one of your own servers, there will be no learning curve, they will be both identical. What changes is (ONE SENTENCE TO CLEARLY EXPLAIN WHAT FUNDAMENTALLY CHANGES BETWEEN THE TWO VERSION OF CATS)... 
+ 
+### Lyon-2-hosted CATS (à revoir)
 
-## Collection interface
+WE HAVE TO EXPLAIN HOW TO ENTER ONE'S CONSUMER KEYS AND SECRETS FOR BOTH VERSION OF CATS.
+As mentioned above, this version of CATS will be hosted on our servers, meaning that you will connect to CATS from your personal computer, send your requests to our server, and then they will take care of the rest, without you having to worry about anything. You will be able to monitor the progress of your collection in real time, and do all the kinds of analyses you wish from your own computer, but taking advantage of the power of our servers. In other words, if for your analyses you need to process hundreds of millions of tweets with a very old computer, it may take a very long time, so the advantage of this method is that as everything is taken care by the servers in Lyon, you will not be limited by the power of your computer. 
 
-## Analysis interface
+The problem with the Lyon-2-hosted version is that the number of people collecting tweets thanks to CATS at the same time has to be limited in order for CATS to be optimal. In other words, if you request access to our servers to use CATS whereas the maximum number of users currently using it is already reached, you will have to wait for other users to stop collecting tweets with CATS to be able to use it. For this reason, we will limit the time of collection through this method to one month per user and per collection. This will enable everyone to have a chance to use CATS without having to wait too long.
+
+### Self-hosted CATS (à revoir)
+
+I'M NOT SURE TO CLEARLY UNDERSTAND... DOES IT MEAN THAT IF SOMEONE WANTS TO USE THIS VERSION OF CATS, THEY WILL HAVE TO SETUP THEIR OWN ONLINE SERVERS ON THROUGH WHICH THEY WILL USE CATS, OR THAT THEY WILL INSTALL CATS ON THEIR OWN COMPUTERS? IN THE FIRST CASE, DOES IT MEAN THAT THEY WILL NOT HAVE TO LET THEIR OWN COMPUTER RUN FOR WEEKS IF THEY WANT TO KEEP COLLECTING TWEETS?
+
+## Collecting and analyzing tweets
+
+CATS is fairly easy to use, and we did our best to make it as user-friendly as possible. It should be obvious now, that the two main goals of CATS are to enable you to collect, and analyze tweets. This section is here to introduce you to these two aspect of CATS. To make things clearer for the user, we divided CATS into two parts, that we call dashboards: a collection dashboard, and an analysis dashboard. This section will introduce you to the different functions of both aspects of CATS. 
+
+### Tweet collection dashboard
+
+Collecting tweets is obviously the first thing you have to do before being able to carry out a study of any kind, and there are different ways of doing it with CATS. 
+
+### Tweet analysis dashboard
 
 # Want to contribute to CATS ?
 
 # Publications
+In this section, we will keep an up-to-date list of all the studies using CATS, so that users can easily be pointed to relevant work, and have an idea of what it is possible to do with it. If you are aware of studies which are not listed here, or are yourself a user of CATS in a study that you published, please contact us so that we can update this list.
 
 
 
