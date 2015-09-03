@@ -41,7 +41,7 @@ If you can't afford to wait a month (at most) to start using CATS, the alternati
 
 ### Self-hosted CATS
 
-I'M NOT SURE TO CLEARLY UNDERSTAND... DOES IT MEAN THAT IF SOMEONE WANTS TO USE THIS VERSION OF CATS, THEY WILL HAVE TO SETUP THEIR OWN ONLINE SERVERS ON THROUGH WHICH THEY WILL USE CATS, OR THAT THEY WILL INSTALL CATS ON THEIR OWN COMPUTERS? IN THE FIRST CASE, DOES IT MEAN THAT THEY WILL NOT HAVE TO LET THEIR OWN COMPUTER RUN FOR WEEKS IF THEY WANT TO KEEP COLLECTING TWEETS?
+You also have the possibility to install CATS on your own computer in order to collect and analyze your corpora of tweets. This method has several advantages over the Lyon-2-hosted CATS
 
 ## Collecting and analyzing tweets
 
