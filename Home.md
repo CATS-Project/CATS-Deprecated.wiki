@@ -79,8 +79,11 @@ Note that for the collection process, you can only apply one of those filters. T
 
 # Want to contribute to CATS ?
 
+# Contact
+
 # Publications
 In this section, we will keep an up-to-date list of all the studies using CATS, so that users can easily be pointed to relevant work, and have an idea of what it is possible to do with it. If you are aware of studies which are not listed here, or are yourself a user of CATS in a study that you published, please contact us so that we can update this list.
+
 
 
 
