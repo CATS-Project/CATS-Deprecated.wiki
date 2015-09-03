@@ -62,6 +62,8 @@ On this dashboard, you can either choose to collect a new corpus or select a cor
 
 Each corpus collection has to have a limited duration that you must specify in this field. It is up to you to decide what the collection time, in days, should be. Note that if you are using a Lyon-2-hosted CATS, the collection time will be limited to a maximum of 30 days per collection in order to allow everyone to have a chance to use it, as mentioned earlier. If you are using a self-hosted version of CATS however, you will be free to collect for as long as you please. Note that specifying a duration for your collection is mandatory.
 
+#### Language filter
+
 ### Collection filters
 
 Once a duration is chosen, you have to select the filter you want to apply to your collection of tweets. This section will review the different filters available to you. The choice of filter will depend on what you wish to analyze in your analyses, and it is up to you to decide. For example, you may want to only collect tweets from a specific region, no matter the content of those tweets. Or you may want to collect tweets containing certain words which are key to your research. Finally, you may also want to focus on specific Twitter users, and collect all the tweets that these users tweeted. 
@@ -75,8 +77,6 @@ Note that to start the collection process, you can only apply one of those filte
 
 
 #### User filter
-
-#### Language filter
 
 
 ### Tweet analysis dashboard
