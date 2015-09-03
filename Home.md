@@ -80,6 +80,10 @@ Note that for the collection process, you can only apply one of those filters. T
 
 ## Exporting results
 
+# How CATS works
+
+## CATS and Twitter's API
+
 # Want to contribute to CATS ?
 
 # Contact
