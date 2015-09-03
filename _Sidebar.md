@@ -11,6 +11,7 @@
             * [Keyword filter] (https://github.com/CATS-Project/CATS/wiki#keyword-filter)
             * [Location filter] (https://github.com/CATS-Project/CATS/wiki#location-filter)
             * [User filter] (https://github.com/CATS-Project/CATS/wiki#user-filter)
+            * [Language filter] (https://github.com/CATS-Project/CATS/wiki#language-filter)
         * [Tweet analysis dashboard] (https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard)
     * [Exporting results] (https://github.com/CATS-Project/CATS/wiki#exporting-results)
 * [How CATS works] (https://github.com/CATS-Project/CATS/wiki#how-cats-works)
