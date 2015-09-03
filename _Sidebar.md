@@ -14,6 +14,6 @@
             * [Location filter] (https://github.com/CATS-Project/CATS/wiki#location-filter)
             * [User filter] (https://github.com/CATS-Project/CATS/wiki#user-filter)
         * [Tweet analysis dashboard] (https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard)
-    * Exporting results
+    * [Exporting results] (https://github.com/CATS-Project/CATS/wiki#exporting-results)
 * [Want to contribute to CATS?] (https://github.com/CATS-Project/CATS/wiki#want-to-contribute-to-cats-)
 * [Publications] (https://github.com/CATS-Project/CATS/wiki#publications)
