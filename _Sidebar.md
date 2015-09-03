@@ -8,5 +8,6 @@
         * [Self-hosted CATS] (https://github.com/CATS-Project/CATS/wiki#self-hosted-cats)
     * [Collecting and analyzing tweets] (https://github.com/CATS-Project/CATS/wiki#collecting-and-analyzing-tweets)
         * [Tweet collection dashboard](https://github.com/CATS-Project/CATS/wiki#tweet-collection-dashboard)
+            * [Duration] (https://github.com/CATS-Project/CATS/wiki#duration)
         * [Tweet analysis dashboard] (https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard)
     * Exporting results
