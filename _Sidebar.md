@@ -1,6 +1,6 @@
 
 * [Introduction] (https://github.com/CATS-Project/CATS/wiki/Introduction)
-    * What is CATS?
+    * [What is CATS?] (https://github.com/CATS-Project/CATS/wiki/What-is-CATS%3F)
     * Getting the Twitter OAuth
 
 * How to use CATS
