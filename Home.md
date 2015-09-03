@@ -33,7 +33,7 @@ As mentioned above, this version of CATS will be hosted on our servers, meaning 
 
 The problem with the Lyon-2-hosted version, on the other hand, is that the number of people collecting tweets thanks to CATS at the same time has to be limited in order for CATS to run optimally. Indeed, if many people use the Lyon 2 servers at the same time, the resources these servers will be able to allocate to each user will quickly become limited. This is why the Lyon-2-hosted CATS is not publicly accessible. In order to be able to use it, you first have to request a CATS login and password. This procedure will enable us to better monitor the number of people using CATS at the same time to ensure that the performances of our servers are constantly optimal. It will also facilitate the communication between us and CATS users, so that we can better guide them when using it. 
 
-Thus, if you request access to our servers to use CATS when the maximum number of users currently using it is reached, you will have to wait for other users to stop collecting tweets with CATS to be able to use it. For this reason, we will limit the time of collection through this method to one month per user and per collection. This will enable everyone to have a chance to use CATS without having to wait too long.
+Thus, if you request access to our servers to use CATS when the maximum number of users currently using it is reached, you will have to wait for other users to stop collecting tweets with CATS to be able to use it. For this reason, we will limit the time of collection through this method to thirty days per user and per collection. This will enable everyone to have a chance to use CATS without having to wait too long.
 
 **To request access to the Lyon-2-hosted CATS, please refer to the contact section of this wiki to get all the details you need to know.**
 
@@ -41,7 +41,7 @@ If you can't afford to wait a month (at most) to start using CATS, the alternati
 
 ### Self-hosted CATS
 
-You also have the possibility to install CATS on your own computer in order to collect and analyze your corpora of tweets. This method has several advantages over the Lyon-2-hosted CATS
+You also have the possibility to install CATS on your own computer in order to collect and analyze your corpora of tweets. This method has several advantages over the Lyon-2-hosted CATS. The first one is what we just explained. If the Lyon 2 servers are too busy, you have to wait for other users to stop using CATS to collect. If for some reason you cannot wait, you have the possibility of installing CATS directly on your computer, and use it as your personal server hosting CATS. Thus you will be able to start using it immediately, and you will be able to collect data for as long as you please, you will not be limited to thirty days only, as you are when using the Lyon 2 servers. The other advantage is that, as 
 
 ## Collecting and analyzing tweets
 
