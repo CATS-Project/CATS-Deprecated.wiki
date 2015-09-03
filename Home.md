@@ -35,7 +35,7 @@ The problem with the Lyon-2-hosted version, on the other hand, is that the numbe
 
 Thus, if you request access to our servers to use CATS when the maximum number of users currently using it is reached, you will have to wait for other users to stop collecting tweets with CATS to be able to use it. For this reason, we will limit the time of collection through this method to thirty days per user and per collection. This will enable everyone to have a chance to use CATS without having to wait too long.
 
-**To request access to the Lyon-2-hosted CATS, please refer to the contact section of this wiki to get all the details you need to know.**
+**To request access to the Lyon-2-hosted CATS, please refer to the [contact](https://github.com/CATS-Project/CATS/wiki#contact) section of this wiki to get all the details you need to know.**
 
 If you can't afford to wait a month (at most) to start using CATS, the alternative you have is to install it directly on your own computer, and use a self-hosted version of CATS.
 
