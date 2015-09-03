@@ -7,7 +7,7 @@
     * [Collecting and analyzing tweets] (https://github.com/CATS-Project/CATS/wiki#collecting-and-analyzing-tweets)
         * [Tweet collection dashboard](https://github.com/CATS-Project/CATS/wiki#tweet-collection-dashboard)
             * [Duration] (https://github.com/CATS-Project/CATS/wiki#duration)
-            * [Language filter] (https://github.com/CATS-Project/CATS/wiki#language-filter)
+            * [Language] (https://github.com/CATS-Project/CATS/wiki#language-filter)
             * [Collection filters] (https://github.com/CATS-Project/CATS/wiki#collection-filters)
             * [Keyword filter] (https://github.com/CATS-Project/CATS/wiki#keyword-filter)
             * [Location filter] (https://github.com/CATS-Project/CATS/wiki#location-filter)
