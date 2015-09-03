@@ -14,6 +14,7 @@
         * [Tweet analysis dashboard] (https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard)
     * [Exporting results] (https://github.com/CATS-Project/CATS/wiki#exporting-results)
 * [How CATS works] (https://github.com/CATS-Project/CATS/wiki#how-cats-works)
+    * [CATS and Twitter's API] (https://github.com/CATS-Project/CATS/wiki#cats-and-twitters-api)
 * [Want to contribute to CATS?] (https://github.com/CATS-Project/CATS/wiki#want-to-contribute-to-cats-)
 * [Contact] (https://github.com/CATS-Project/CATS/wiki#contact)
 * [Publications] (https://github.com/CATS-Project/CATS/wiki#publications)
