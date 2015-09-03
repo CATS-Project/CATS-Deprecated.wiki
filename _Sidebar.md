@@ -7,6 +7,6 @@
         * [Lyon-2-hosted CATS] (https://github.com/CATS-Project/CATS/wiki#lyon-2-hosted-cats)
         * [Self-hosted CATS] (https://github.com/CATS-Project/CATS/wiki#self-hosted-cats)
     * [Collecting and analyzing tweets] (https://github.com/CATS-Project/CATS/wiki#collecting-and-analyzing-tweets)
-    * [Collecting tweets](https://github.com/CATS-Project/CATS/wiki/Collecting-tweets)
-    * Analyzing tweets
+        * [Tweet collection dashboard](https://github.com/CATS-Project/CATS/wiki#tweet-collection-dashboard)
+        * [Tweet analysis dashboard]
     * Exporting results
