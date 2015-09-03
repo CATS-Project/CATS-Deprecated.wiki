@@ -1,6 +1,6 @@
 
 * [Introduction] (https://github.com/CATS-Project/CATS/wiki/Introduction)
-* [What is CATS?] (https://github.com/CATS-Project/CATS/wiki/What-is-CATS%3F)
+* [What is CATS?] (https://github.com/CATS-Project/CATS/wiki#what-is-cats)
 
 
 * [How to use CATS] (https://github.com/CATS-Project/CATS/wiki/How-to-use-CATS%3F)
