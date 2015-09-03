@@ -62,7 +62,11 @@ On this dashboard, you can either choose to collect a new corpus or select a cor
 
 Each corpus collection has to have a limited duration that you must specify in this field. It is up to you to decide what the collection time, in days, should be. Note that if you are using a Lyon-2-hosted CATS, the collection time will be limited to a maximum of 30 days per collection in order to allow everyone to have a chance to use it, as mentioned earlier. If you are using a self-hosted version of CATS however, you will be free to collect for as long as you please. Note that specifying a duration for your collection is mandatory.
 
-#### Language filter
+#### Language
+
+No matter which collection filter you will choose (see below), you have the possibility to only keep the tweets which are in a specific language. This feature may be interesting if you want to isolate one category of speakers in a specific region for example (e.g. Spanish speakers in the US for example). Thus, if you collect tweets from the US with the location filter, and specify that you only want tweets detected as being in Spanish, you will only collect those tweets. You can also only select a language filter, with no specific collection filter, which will result in CATS only collecting tweets considered as being in Spanish, no matter who tweeted them, or where they were tweeted from.
+
+IMPORTANT: One drawback with the language filter is that the quality of the text mining tools that you may apply to your corpus with the Tweet analysis dashboard may vary according to the language of your tweets. Indeed, most of these tools work better with English or French tweets, and are less efficient with other languages (REFERENCES NEEDED). Thus, if you choose to collect tweets in a language other than English or French, you have to be careful with the interpretations that you will draw if you use the CATS Tweets analysis dashboard, as the results may not be as relevant as they would be with English or French.
 
 ### Collection filters
 
