@@ -76,6 +76,8 @@ Note that to start the collection process, you can only apply one of those filte
 
 #### User filter
 
+#### Language filter
+
 
 ### Tweet analysis dashboard
 
