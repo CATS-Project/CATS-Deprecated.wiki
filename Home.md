@@ -20,11 +20,11 @@ Before using CATS to collect tweets through Twitter's API, you must be able to c
 
 So, to get your own access tokens, you first have to have a Twitter account. If you don't have a Twitter account, you can create one here: https://twitter.com/signup
 
-Once you logged-in to your (newly created) Twitter account, the next thing you have to do is to create an application on the Twitter Developer Site at https://dev.twitter.com/apps. Once it is created, in your new application's options, you should see a tab called "Key and Access Tokens", on which you will see your "Consumer Key", and your "Consumer Secret"; these are the access tokens you will need to connect to Twitter's API with CATS. Keep them a secret, they should never be made publicly available.
+Once you logged-in to your (newly created) Twitter account, the next thing you have to do is to create an application on the Twitter Developer Site at https://dev.twitter.com/apps. Once it is created, in your new application's options, you should see a tab called "Key and Access Tokens", on which you will see your "Consumer Key", your "Consumer Secret", your "Access Token", and "Access Token Secret"; these are the access tokens you will need to connect to Twitter's API with CATS. Keep them a secret, they should never be made publicly available.
 
 ## What kinds of CATS are there?
 
-Now that you have your consumer key and secret ready to use, you have to choose the kind of CATS you are going to use. As we mentioned earlier, there are at the moment two versions of CATS. One version which will be hosted by the servers of the university of Lyon 2, and one version which will be hosted by your own server. Why would you go through the trouble of hosting your own server running CATS you may ask? Because both versions of CATS do not have the same advantages, and both have some limitations that we will review in the next two sections. What you have to understand though, is that both versions of CATS will be using the same interface. In other words, if you want to go from a version of CATS hosted by Lyon to a version hosted by one of your own servers, there will be no learning curve, they will be both identical. What changes simply is the person/organization hosting the server running CATS, that's it, but we will come back to that in greater details in the next section.
+Now that you have your access tokens ready to use, you have to choose the kind of CATS you are going to use. As we mentioned earlier, there are at the moment two versions of CATS. One version which will be hosted by the servers of the university of Lyon 2, and one version which will be hosted by your own server. Why would you go through the trouble of hosting your own server running CATS you may ask? Because both versions of CATS do not have the same advantages, and both have some limitations that we will review in the next two sections. What you have to understand though, is that both versions of CATS will be using the same interface. In other words, if you want to go from a version of CATS hosted by Lyon to a version hosted by one of your own servers, there will be no learning curve, they will be both identical. What changes simply is the person/organization hosting the server running CATS, that's it, but we will come back to that in greater details in the next section.
  
 ### Lyon-2-hosted CATS
 
@@ -60,7 +60,7 @@ On this dashboard, you can either choose to collect a new corpus or select a cor
 
 #### Duration
 
-Each corpus collection has to have a limited duration that you must specify in this field. If you are using a Lyon-2-hosted CATS, the collection time will be limited to a maximum of 30 days per collection in order to allow everyone to have a chance to use it, as mentioned earlier. If you are using a self-hosted version of CATS however, you will be free to collect for as long as you please. Note that specifying a duration for your collection is mandatory.
+Each corpus collection has to have a limited duration that you must specify in this field. It is up to you to decide what the collection time, in days, should be. Note that if you are using a Lyon-2-hosted CATS, the collection time will be limited to a maximum of 30 days per collection in order to allow everyone to have a chance to use it, as mentioned earlier. If you are using a self-hosted version of CATS however, you will be free to collect for as long as you please. Note that specifying a duration for your collection is mandatory.
 
 ### Collection filters
 
