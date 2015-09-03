@@ -28,14 +28,14 @@ Once you logged-in to your (newly created) Twitter account, the next thing you h
 
 Now that you have your consumer key and secret ready to use, you have to choose the kind of CATS you are going to use. As we mentioned earlier, there are at the moment two versions of CATS. One version which will be hosted by the servers of the university of Lyon 2, and one version which will be hosted by your own server. Why would you go through the trouble of hosting your own server running CATS you may ask? Because both versions of CATS do not have the same advantages, and both have some limitations that we will review in the next two sections. What you have to understand though, is that both versions of CATS will be using the same interface. In other words, if you want to go from a version of CATS hosted by Lyon to a version hosted by one of your own servers, there will be no learning curve, they will be both identical. What changes is (ONE SENTENCE TO CLEARLY EXPLAIN WHAT FUNDAMENTALLY CHANGES BETWEEN THE TWO VERSION OF CATS)... 
  
-### Lyon-2-hosted CATS (à revoir)
+### Lyon-2-hosted CATS
 
 WE HAVE TO EXPLAIN HOW TO ENTER ONE'S CONSUMER KEYS AND SECRETS FOR BOTH VERSION OF CATS.
 As mentioned above, this version of CATS will be hosted on our servers, meaning that you will connect to CATS from your personal computer, send your requests to our server, and then they will take care of the rest, without you having to worry about anything. You will be able to monitor the progress of your collection in real time, and do all the kinds of analyses you wish from your own computer, but taking advantage of the power of our servers. In other words, if for your analyses you need to process hundreds of millions of tweets with a very old computer, it may take a very long time, so the advantage of this method is that as everything is taken care by the servers in Lyon, you will not be limited by the power of your computer. 
 
 The problem with the Lyon-2-hosted version is that the number of people collecting tweets thanks to CATS at the same time has to be limited in order for CATS to be optimal. In other words, if you request access to our servers to use CATS whereas the maximum number of users currently using it is already reached, you will have to wait for other users to stop collecting tweets with CATS to be able to use it. For this reason, we will limit the time of collection through this method to one month per user and per collection. This will enable everyone to have a chance to use CATS without having to wait too long.
 
-### Self-hosted CATS (à revoir)
+### Self-hosted CATS
 
 I'M NOT SURE TO CLEARLY UNDERSTAND... DOES IT MEAN THAT IF SOMEONE WANTS TO USE THIS VERSION OF CATS, THEY WILL HAVE TO SETUP THEIR OWN ONLINE SERVERS ON THROUGH WHICH THEY WILL USE CATS, OR THAT THEY WILL INSTALL CATS ON THEIR OWN COMPUTERS? IN THE FIRST CASE, DOES IT MEAN THAT THEY WILL NOT HAVE TO LET THEIR OWN COMPUTER RUN FOR WEEKS IF THEY WANT TO KEEP COLLECTING TWEETS?
 
