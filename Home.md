@@ -71,6 +71,8 @@ Note that for the collection process, you can only apply one of those filters. T
 
 ### Tweet analysis dashboard
 
+## Exporting results
+
 # Want to contribute to CATS ?
 
 # Publications
