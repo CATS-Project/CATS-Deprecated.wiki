@@ -96,6 +96,8 @@ As mentioned before, the keyword filter enables to collect any tweets containing
 
 # Want to contribute to CATS ?
 
+# Want to report an issue ?
+
 # Contact
 
 # Terms of use and privacy
