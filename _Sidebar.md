@@ -17,6 +17,7 @@
 * [How CATS works] (https://github.com/CATS-Project/CATS/wiki#how-cats-works)
     * [CATS and Twitter's API] (https://github.com/CATS-Project/CATS/wiki#cats-and-twitters-api)
 * [Want to contribute to CATS?] (https://github.com/CATS-Project/CATS/wiki#want-to-contribute-to-cats-)
+* [Want to report an issue ?] (https://github.com/CATS-Project/CATS/wiki#want-to-report-an-issue-)
 * [Terms of use and privacy] (https://github.com/CATS-Project/CATS/wiki#terms-of-use-and-privacy)
 * [Contact] (https://github.com/CATS-Project/CATS/wiki#contact)
 * [Publications] (https://github.com/CATS-Project/CATS/wiki#publications)
