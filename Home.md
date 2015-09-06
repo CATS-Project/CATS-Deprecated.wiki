@@ -93,7 +93,7 @@ This keyword collection filter only focuses on the content of the tweets themsel
 
 This filter enables you to collect all the tweets from specific users. To do that, simple enter a list of usernames separated by a space (remember that the space is considered as "and" by CATS). Be careful, on Twitter, the username of a user is the name which is preceded by the "@" symbol, but in CATS, you should not leave the "@" symbol when listing the users whose tweets you want to collect. Thus, if you wanted to collect tweets from the users @adrienguille, @tomselleck and @NoelGallagher, in CATS you would enter "adrienguille tomselleck NoelGallagher".
 
-The user filter will collect all the tweets tweeted by the users you mentioned, 
+The user filter will collect all the tweets tweeted by the users you mentioned, even the ones which have been tweeted before the beginning of the collection process. This is because for this collection method, CATS accesses the timeline of each user you mention, so it is able to retrieve tweets anterior to the beginning of the collection.
 
 ### Tweet analysis dashboard
 
