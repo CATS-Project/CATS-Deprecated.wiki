@@ -88,6 +88,11 @@ This keyword collection filter only focuses on the content of the tweets themsel
 
 #### Location filter
 
+This filter enables you to only collect geolocated tweets which fall within an area of your choice. This collection method is very interesting if you want to focus on users from a specific region/country. In order for CATS to determine this region, you have to give a comma-separated list of longitude,latitude pairs specifying a set of bounding boxes to filter tweets by, the southwest corner of the bounding box coming first. Only geolocated tweets falling within the requested bounding boxes will be collected by CATS. In other words, you have to enter two sets of coordinates representing the southwestern and northeastern angles of a square which would determine the region you are interested in. For example, the set of coordinates "-122.75,36.8,-121.75,37.8" would match the San Francisco area; "-122.75" being the longitude coordinates of the south-west angle of the bounding box, "36.8" being the latitude of that very angle, and "121.75" and "37.8" being respectively the longitude and latitude of the north-east angle of the bounding box.
+
+To help you determine the bounding boxes of the areas which are relevant to you, there are several online tools available, but Google Maps also provides the longitude and latitude information you need: https://www.google.com/maps/
+
+Left-clicking once anywhere on the map will display the coordinates of that point at the bottom of the screen. However, note that the first value displayed corresponds to the latitude, and the second one is the longitude, so be careful when entering those coordinates in CATS, as the first one you have to give for each pair is the longitude. Also, do not forget that the southwest corner of your bounding box has to come first.
 
 #### User filter
 
