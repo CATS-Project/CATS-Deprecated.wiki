@@ -120,12 +120,17 @@ The user filter, as the other filters, will only enable you to collect tweets tw
 
 # Want to report an issue ?
 
+If you experience a bug with CATS, or feel like a new feature could be added to the interface, feel free to post it in the "Issues" section, on the right hand side of this wiki. Before submitting the issue, try to see if you can reproduce it. When submitting the issue, be as descriptive as possible of the bug, as the more accurate you will be, the better we will be able to spot and fix it. Please only use the "Issues" section to report bugs, problems, or new features that you feel could be useful to many people. Do not use this section to ask questions. If you have any question, or if you would like to know more about any feature of CATS, please [contact](https://github.com/CATS-Project/CATS/wiki#contact) us and ask your question directly.
+
 # Contact
 
 # Terms of use and privacy
 
 # Publications
-In this section, we will keep an up-to-date list of all the studies using CATS, so that users can easily be pointed to relevant work, and have an idea of what it is possible to do with it. If you are aware of studies which are not listed here, or are yourself a user of CATS in a study that you published, please [contact](https://github.com/CATS-Project/CATS/wiki#contact) us so that we can update this list.
+In this section, we will keep an up-to-date list of all the studies using CATS, so that users can easily be pointed to relevant work, and have an idea of what it is possible to do with CATS. If you are aware of studies which are not listed here, or are yourself a user of CATS in a study that you published, please [contact](https://github.com/CATS-Project/CATS/wiki#contact) us so that we can update this list.
+
+M. Gauthier, A. Guille, A. Deseille, and F. Rico. 2015. "Text Mining and Twitter to Analyze British Swearing Habits". In Proceedings of the 1st International Conference on Twitter for Research.
+https://www.academia.edu/13924468/Text_Mining_and_Twitter_to_Analyze_British_Swearing_Habits
 
 
 
