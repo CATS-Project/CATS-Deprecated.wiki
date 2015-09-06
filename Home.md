@@ -91,9 +91,15 @@ This keyword collection filter only focuses on the content of the tweets themsel
 
 #### User filter
 
-This filter enables you to collect all the tweets from specific users. To do that, simple enter a list of usernames separated by a space (remember that the space is considered as "and" by CATS). Be careful, on Twitter, the username of a user is the name which is preceded by the "@" symbol, but in CATS, you should not leave the "@" symbol when listing the users whose tweets you want to collect. Thus, if you wanted to collect tweets from the users @adrienguille, @tomselleck and @NoelGallagher, in CATS you would enter "adrienguille tomselleck NoelGallagher".
+This filter enables you to collect all the tweets from specific users. To do that, you have to enter a list of Twitter IDs corresponding to the Twitter users you are interested in. Each Twitter user is associated to a unique ID, which is represented by a list of numbers. This ID is not openly displayed on one's Twitter profile, but is easy to retrieve with this online application: http://tweeterid.com/
 
-The user filter will collect all the tweets tweeted by the users you mentioned, even the ones which have been tweeted before the beginning of the collection process. This is because for this collection method, CATS accesses the timeline of each user you mention, so it is able to retrieve tweets anterior to the beginning of the collection.
+To get the ID associated to a user thanks to this application, simply enter the username you are interested in, and press "convert". Note that the Twitter username is the name preceded by the "@" symbol. Thus, if you want to retrieve the Twitter ID of the user @tomselleck, enter @tomselleck, and click on "convert" to obtain the ID of that user.
+
+Once you have the list of all the user IDs you want to collect tweets from, enter them separated by a comma in the user filter field in CATS.
+
+This collection method will thus enable you to collect all the tweets from the users whose IDs you mentioned. Note that retweets from other users will also be collected. Indeed, a tweet from someone retweeting one of the users you mentioned will be collected as well. This detail is important, because this can potentially make your corpus grow very fast if you focus on public figures who are likely to be retweeted a lot. 
+
+The user filter, as the other filters, will only enable you to collect tweets tweeted after the beginning of the collection, and not before.
 
 ### Tweet analysis dashboard
 
