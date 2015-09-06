@@ -78,9 +78,11 @@ Note that to start the collection process, you can only apply ONE of those filte
 
 #### Keyword filter
 
-As mentioned before, the keyword filter enables to collect any tweets containing at least one, or more words present in the list of words you enter in this field. Two operators are available for the keyword filter: the "and" operator, and the "or" operator. The "and" operator is represented with a space, and the "or" operator is represented with a ",". So, if you enter "cat cheese Elvis" in your list of keywords, CATS will collect all the tweets containing "cat" and "cheese" and "Elvis" in the same tweet (and yes, I'm sure it's very common!). On the other hand, if you enter "cat,cheese,Elvis" in the keyword field, CATS will collect all the tweets containing either "cat", or "cheese", or "Elvis". It is also possible to combine both operators, and thus if you enter "cat cheese Elvis,moustache", CATS will collect all the tweets containing "cat" and "cheese" and "Elvis", as well as the tweets containing "moustache". In this case the "or" operator (",") serves as a delimitation between the two kinds of tweets that you wish to collect: the ones containing all three words "cat", "cheese" and "Elvis", and the tweets simply containing the word "moustache". 
+As mentioned before, the keyword filter enables to collect in real time tweets containing at least one, or more words present in the list of words you enter in this field. Two operators are available for the keyword filter: the "and" operator, and the "or" operator. The "and" operator is represented with a space, and the "or" operator is represented with a ",". So, if you enter "cat cheese Elvis" in your list of keywords, CATS will collect all the tweets containing "cat" and "cheese" and "Elvis" in the same tweet (and yes, I'm sure it's very common!). On the other hand, if you enter "cat,cheese,Elvis" in the keyword field, CATS will collect all the tweets containing either "cat", or "cheese", or "Elvis". It is also possible to combine both operators, and thus if you enter "cat cheese Elvis,moustache", CATS will collect all the tweets containing "cat" and "cheese" and "Elvis", as well as the tweets containing "moustache". In this case the "or" operator (",") serves as a delimitation between the two kinds of tweets that you wish to collect: the ones containing all three words "cat", "cheese" and "Elvis", and the tweets simply containing the word "moustache". 
 
 Note that CATS in case insensitive, so here it would also collect the tweets containing "elvis".
+
+Also note that this filter will collect tweets matching your query as they are tweeted. In other words, CATS will collect tweets tweeted AFTER the beginning of your collection. Tweets collected using this filter will be collected in real time, and you will not be able to collect tweets which have been tweeted BEFORE the beginning of the collection process. 
 
 This keyword collection filter only focuses on the content of the tweets themselves, and does not take into account other parameters like the location, or the user tweeting this. But again, if you want to apply other filters to this collection, you still have the possibility to do it with the Tweet analysis dashboard, after the collection process. 
 
@@ -89,6 +91,9 @@ This keyword collection filter only focuses on the content of the tweets themsel
 
 #### User filter
 
+This filter enables you to collect all the tweets from specific users. To do that, simple enter a list of usernames separated by a space (remember that the space is considered as "and" by CATS). Be careful, on Twitter, the username of a user is the name which is preceded by the "@" symbol, but in CATS, you should not leave the "@" symbol when listing the users whose tweets you want to collect. Thus, if you wanted to collect tweets from the users @adrienguille, @tomselleck and @NoelGallagher, in CATS you would enter "adrienguille tomselleck NoelGallagher".
+
+The user filter will collect all the tweets tweeted by the users you mentioned, 
 
 ### Tweet analysis dashboard
 
