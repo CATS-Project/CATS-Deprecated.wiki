@@ -97,6 +97,8 @@ The user filter will collect all the tweets tweeted by the users you mentioned,
 
 ### Tweet analysis dashboard
 
+#### What information is associated to each tweet ?
+
 ## Exporting results
 
 # How CATS works
