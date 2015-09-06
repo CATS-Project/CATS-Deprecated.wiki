@@ -13,7 +13,7 @@
             * [Location filter] (https://github.com/CATS-Project/CATS/wiki#location-filter)
             * [User filter] (https://github.com/CATS-Project/CATS/wiki#user-filter)
         * [Tweet analysis dashboard] (https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard)
-            [What information is associated to each tweet?] (https://github.com/CATS-Project/CATS/wiki#what-information-is-associated-to-each-tweet-)
+            * [What information is associated to each tweet?] (https://github.com/CATS-Project/CATS/wiki#what-information-is-associated-to-each-tweet-)
     * [Exporting results] (https://github.com/CATS-Project/CATS/wiki#exporting-results)
 * [How CATS works] (https://github.com/CATS-Project/CATS/wiki#how-cats-works)
     * [CATS and Twitter's API] (https://github.com/CATS-Project/CATS/wiki#cats-and-twitters-api)
