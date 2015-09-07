@@ -46,11 +46,9 @@ You also have the possibility to install CATS on your own computer in order to c
 The only potential drawback with this solution, is that your computer will be the server managing all the operations, and thus you will depend on its power to do everything, from the collection of tweets, to the analyses of your corpora. Thus, when collecting tweets, your self-hosted CATS will only collect while your computer is on and has access to the Internet, so you will have to let it run for as long as you want your collection to last. Of course, depending on the methodology you adopt for creating your corpus of tweets, you can shutdown your computer and stop the collection, but very often, people carrying out studies on Twitter want to have a corpus which is as representative as possible, and frequent interruptions during the collection process may not be an optimal way to reach this representativeness, but you decide what you want to do.
 The same principle applies for the analyses you want to carry out with your self-hosted CATS; the time it will take for certain processes to run will be directly linked to the speed of your computer. For corpora of reasonable sizes of course, this will not be a problem, but when reaching several million tweets, an older computer may take a long time to process. It is not necessarily a problem, and not everyone will be concerned by this aspect, but we want to make sure that users are aware of the potential limits of both version of CATS.   
 
-# Collecting and analyzing tweets
+# Tweet collection dashboard
 
-CATS is fairly easy to use, and we did our best to make it as user-friendly as possible. It should be obvious now, that the two main goals of CATS are to enable you to collect, and analyze tweets. This section is here to introduce you to these two aspect of CATS. To make things clearer for the user, we divided CATS into two parts, that we call dashboards: a collection dashboard, and an analysis dashboard. This section will introduce you to the different functions of both aspects of CATS. 
-
-## Tweet collection dashboard
+CATS is fairly easy to use, and we did our best to make it as user-friendly as possible. It should be obvious now, that the two main goals of CATS are to enable you to collect, and analyze tweets. This section is here to introduce you to the first of these two aspect of CATS. To make things clearer for the user, we divided CATS into two parts, that we call dashboards: a collection dashboard, and an analysis dashboard. This section will introduce you to the first one you will use: the collection dashboard.
 
 Collecting tweets is obviously the first thing you have to do before being able to carry out a Twitter study of any kind, and there are different ways of doing it with CATS. This section will present the different parameters you can, and have to take into account when collecting a corpus. The screenshot below shows what the collection dashboard looks like:
 
@@ -58,11 +56,11 @@ Collecting tweets is obviously the first thing you have to do before being able 
 
 On this dashboard, you can either choose to collect a new corpus or select a corpus collected previously. Each CATS user will be allocated their personal credentials giving access to a private account. Thus, the different corpora that you will collect with CATS will be accessible by no one else but you. 
 
-### Duration
+## Duration
 
 Each corpus collection has to have a limited duration that you must specify in this field. It is up to you to decide what the collection time, in days, should be. Note that if you are using a Lyon-2-hosted CATS, the collection time will be limited to a maximum of 30 days in a row per collection in order to allow everyone to have a chance to use it, as mentioned earlier. If you are using a self-hosted version of CATS however, you will be free to collect for as long as you please. Note that specifying a duration for your collection is mandatory.
 
-### Language
+## Language
 
 No matter which collection filter you will choose (see below), you have the possibility to only keep the tweets which are in a specific language. This feature may be interesting if you want to isolate one category of speakers in a specific region for example (e.g. Spanish speakers in the US). Thus, if you collect tweets from the US with the location filter, and specify that you only want tweets detected as being in Spanish, you will only collect those tweets. You also have the possibility to only select a language filter, which will result in CATS only collecting tweets considered as being in the language you specified, no matter who tweeted them, or where they were tweeted from.
 
@@ -70,13 +68,13 @@ To assign a specific language to a tweet, CATS uses the language detection syste
 
 IMPORTANT: One drawback with the language filter is that the quality of the text mining tools that you may apply to your corpus with the Tweet analysis dashboard may vary according to the language of your tweets. Indeed, most of these tools work better with English or French tweets, and are less efficient with other languages (REFERENCES NEEDED). This is due to the way these tools work. For example, many of these tools first need to lemmatize a corpus, and because of the morphology and grammatical rules of certain languages, some lemmatizers will work more or less efficiently. Thus, if you choose to collect tweets in a language other than English or French, you have to be careful with the interpretations that you will draw if you use the CATS Tweets analysis dashboard, as the results may not be as relevant as they would be with English or French.
 
-## Collection filters
+# Collection filters
 
 Once a duration is chosen, you have to select the filter you want to apply to your collection of tweets. This section will review the different filters available to you. The choice of filter will depend on the way you want to collect you rcorpus, and it is up to you to decide. For example, you may want to only collect tweets from a specific region, no matter the content of those tweets. Or you may want to collect tweets containing certain words which are key to your research. Finally, you may also want to focus on specific Twitter users, and collect all the tweets that these users tweeted. 
 
 Note that to start the collection process, you can only apply ONE of those filters. Thus, you cannot collect tweets from a specific region AND containing specific words for example. What you can do however, if you absolutely need to combine those two (or more) aspects, is collect all the tweets from the region which is of interest to you, and then, when using the analysis dashboard, isolate only the tweets containing the words you are interested in. Check the section on the [Tweet analysis dashboard](https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard) to have more information on how to filter your corpus, or do not hesitate to [contact](https://github.com/CATS-Project/CATS/wiki#contact) us if you are unsure of the methodology to adopt to combine several parameters in the most efficient way.
 
-### Keyword filter
+## Keyword filter
 
 As mentioned before, the keyword filter enables to collect in real time tweets containing at least one, or more words present in the list of words you enter in this field. Two operators are available for the keyword filter: the "and" operator, and the "or" operator. The "and" operator is represented with a space, and the "or" operator is represented with a ",". So, if you enter "cat cheese Elvis" in your list of keywords, CATS will collect all the tweets containing "cat" and "cheese" and "Elvis" in the same tweet (and yes, I'm sure it's very common!). On the other hand, if you enter "cat,cheese,Elvis" in the keyword field, CATS will collect all the tweets containing either "cat", or "cheese", or "Elvis". It is also possible to combine both operators, and thus if you enter "cat cheese Elvis,moustache", CATS will collect all the tweets containing "cat" and "cheese" and "Elvis", as well as the tweets containing "moustache". In this case the "or" operator (",") serves as a delimitation between the two kinds of tweets that you wish to collect: the ones containing all three words "cat", "cheese" and "Elvis", and the tweets simply containing the word "moustache". 
 
@@ -86,7 +84,7 @@ Also note that this filter will collect tweets matching your query as they are t
 
 This keyword collection filter only focuses on the content of the tweets themselves, and does not take into account other parameters like the location, or the user tweeting this. But again, if you want to apply other filters to this collection, you still have the possibility to do it with the Tweet analysis dashboard, after the collection process. 
 
-### Location filter
+## Location filter
 
 This filter enables you to only collect geolocated tweets which fall within an area of your choice. This collection method is very interesting if you want to focus on users from a specific region/country. In order for CATS to determine this region, you have to give a comma-separated list of longitude,latitude pairs specifying a set of bounding boxes to filter tweets by, the southwest corner of the bounding box coming first. Only geolocated tweets falling within the requested bounding boxes will be collected by CATS. In other words, you have to enter two sets of coordinates representing the southwestern and northeastern angles of a square which would determine the region you are interested in. For example, the set of coordinates "-122.75,36.8,-121.75,37.8" would match the San Francisco area; "-122.75" being the longitude coordinates of the south-west angle of the bounding box, "36.8" being the latitude of that very angle, and "121.75" and "37.8" being respectively the longitude and latitude of the north-east angle of the bounding box.
 
@@ -94,7 +92,7 @@ To help you determine the bounding boxes of the areas which are relevant to you,
 
 Left-clicking once anywhere on the map will display the coordinates of that point at the bottom of the screen. However, note that the first value displayed corresponds to the latitude, and the second one is the longitude, so be careful when entering those coordinates in CATS, as the first one you have to give for each pair is the longitude. Also, do not forget that the southwest corner of your bounding box has to come first.
 
-### User filter
+## User filter
 
 This filter enables you to collect all the tweets from specific users. To do that, you have to enter a list of Twitter IDs corresponding to the Twitter users you are interested in. Each Twitter user is associated to a unique ID, which is represented by a list of numbers. This ID is not openly displayed on one's Twitter profile, but is easy to retrieve with this online application: http://tweeterid.com/
 
@@ -106,7 +104,7 @@ This collection method will thus enable you to collect all the tweets from the u
 
 The user filter, as the other filters, will only enable you to collect tweets tweeted after the beginning of the collection, and not before.
 
-## Tweet analysis dashboard
+# Tweet analysis dashboard
 
 The goal of this section will be to present the different analysis tools featured in CATS. Some of them are relatively standard, but others are more specific, so a review of all these tools will explain how they work, and how to use them, so that users know exactly what method can best fit their needs, as well as the limitations of some of them. As with other sections, this one will be updated regularly as new features will be implemented in CATS. Our goal is to add new functions with time, in order to regularly provide new tools enabling people to analyze various aspects of their corpora.
 
@@ -114,7 +112,7 @@ Once you start collecting tweets with CATS, you will be able to analyze your cor
 
 All along this section, several screenshots will show what each part of the analysis dashboard look like to make it easier for the reader to understand how CATS works.
 
-### Corpus filtering
+## Corpus filtering
 
 Once some tweets are collected, it is possible to analyze them in the analysis dashboard, even before the end of the collection process. However, remember that the data will be updated once per day, at midnight, so don't worry if you can't see any evolution in your corpus during the first day.
 
@@ -128,7 +126,7 @@ These filters enable you to isolate a certain category of tweets on which you wa
 
 Note that when filtering by keyword, only an OR operator applies if you enter a list of more than one keyword. This means that if you enter "bread,cheese,bacon" in your keyword filter, CATS will keep the tweets containing "bread", or "cheese", or "bacon". Incidentally, you will also have the tweets containing "bread" and "cheese" and/or "bacon" for example, but you cannot directly filter only the tweets containing "bread" and "cheese". However, if you want to isolate tweets containing words co-occurring in the same tweet, you can use the "[tweet browsing](https://github.com/CATS-Project/CATS/wiki#tweets)" tool also available in the analysis dashboard, as this tool only features an AND operator.
 
-### Tweets and their meta-data... Meta what ?
+## Tweets and their meta-data... Meta what ?
 
 Before reviewing the different analytic tools present in the analysis dashboard, it is important to know that when collecting tweets, various information, called meta-data, are stored along with the content of the tweets themselves. Actually, among all the meta data collected, the content of the tweet itself only represents a small proportion of all that is collected. Then, information such as the date of publication of the tweet, username of the author, description the user provided, etc, is available. To have a description of all the possible meta-data stored along with each tweet, feel free to visit: https://dev.twitter.com/overview/api/users
 
@@ -138,23 +136,23 @@ These meta-data will be accessible by CATS users, either through the analysis da
 
 In order for these csv files to be more concise and readable, not all meta-data will be displayed by default. Thus, only the meta-data concerning the name of the user, their screen name, their description, the content of the tweet, the date, geolocation and the language will be displayed by default. In order to have access to the other meta-data, which we call the "advanced meta-data", users will have to manually choose to download them thanks to the "advanced meta-data" box. By doing that, you will download the entire list of meta-data associated to each tweet (there are loads of them, be warned!).
 
-### Corpus browsing
+## Corpus browsing
 
-#### Vocabulary
+### Vocabulary
 
-#### Tweets
+### Tweets
 
-### Corpus Mining
+## Corpus Mining
 
-#### Named-entity recognition
+### Named-entity recognition
 
-#### Topic modeling
+### Topic modeling
 
-#### Latent Dirichlet Allocation (LDA)
+### Latent Dirichlet Allocation (LDA)
 
-#### Latent Semantic Analysis (LSA)
+### Latent Semantic Analysis (LSA)
 
-#### Event detection and tracking
+### Event detection and tracking
 
 # How CATS works
 
