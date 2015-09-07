@@ -118,6 +118,14 @@ All along this section, several screenshots will show what each part of the anal
 
 Once some tweets are collected, it is possible to analyze them in the analysis dashboard, even before the end of the collection process. However, remember that the data will be updated once per day, at midnight, so don't worry if you can't see any evolution in your corpus during the first day.
 
+Because you don't necessarily want to analyze your whole corpus at once, CATS gives you the possibility to filter your corpora according to the date at which tweets were published, or according to keywords. As shown in the screenshot below, corpus filtering is the first option you have in the analysis dashboard:
+
+!!! SCREENSHOT NEEDED !!!
+
+The number displayed below the "download tweets" box represents the number of tweets currently filtered. If no filter is applied, the number displayed will correspond to the total number of tweets in your corpus. Once a date, or keyword filter is entered, pressing the "filter tweets" button will enable you to only focus on the tweets matching this filter. So, entering "2015-04-06 2015-04-13" in the date filter for example, will only keep the tweets emitted in between those two dates, and entering "chocolate" will only keep the tweets containing the word "chocolate". These filters will enable you to isolate a certain category of tweets on which you want to apply the other tools available in the analysis dashboard. Note that when applying a filter of any kind, the number below the "download tweets" box will change, to indicate the number of tweets matching the filter applied. If nothing matches your filter, "no match" will be displayed.
+
+Note that when filtering by keyword, only an OR operator applies if you enter a list of more than one keyword. This means that if you enter "bread,cheese,bacon" in your keyword filter, CATS will keep the tweets containing "bread", or "cheese", or "bacon". Incidentally, you will also have the tweets containing "bread" and "cheese" and/or "bacon" for example, but you cannot directly filter only the tweets containing "bread" and "cheese". However, if you want to isolate tweets containing words co-occurring in the same tweet, you can use the "tweet browsing" tool
+
 #### By date
 
 #### By keyword
