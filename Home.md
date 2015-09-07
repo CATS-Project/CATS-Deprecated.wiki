@@ -120,7 +120,7 @@ Before reviewing the different aspects of the analysis dashboard, it is importan
 
 Depending on the preferences of each user, not all kinds of meta-data will be available. Thus, if a user decided to disable the geolocation, this information will not appear.
 
-These meta-data will be accessible by CATS users, either through CATS itself, or when [downloading tweets](https://github.com/CATS-Project/CATS/wiki#downloading-tweets) to analyze them with tools other than CATS.
+These meta-data will be accessible by CATS users, either through the analysis dashboard itself, or when [downloading tweets](https://github.com/CATS-Project/CATS/wiki#downloading-tweets) (check this section for more details) in a csv file for example to analyze them with tools other than CATS. In order for these csv files to be more concise and readable, not all meta-data will be displayed by default 
 
 ### Corpus filtering
 
