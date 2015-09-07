@@ -128,7 +128,7 @@ These filters enable you to isolate a certain category of tweets on which you wa
 
 Note that when filtering by keyword, only an OR operator applies if you enter a list of more than one keyword. This means that if you enter "bread,cheese,bacon" in your keyword filter, CATS will keep the tweets containing "bread", or "cheese", or "bacon". Incidentally, you will also have the tweets containing "bread" and "cheese" and/or "bacon" for example, but you cannot directly filter only the tweets containing "bread" and "cheese". However, if you want to isolate tweets containing words co-occurring in the same tweet, you can use the "[tweet browsing](https://github.com/CATS-Project/CATS/wiki#tweets)" tool also available in the analysis dashboard, as this tool only features an AND operator.
 
-### Tweets and their meta-data: meta what ?
+### Tweets and their meta-data... Meta what ?
 
 Before reviewing the different analytic tools present in the analysis dashboard, it is important to know that when collecting tweets, various information, called meta-data, are stored along with the content of the tweets themselves. Actually, among all the meta data collected, the content of the tweet itself only represents a small proportion of all that is collected. Then, information such as the date of publication of the tweet, username of the author, description the user provided, etc, is available. To have a description of all the possible meta-data stored along with each tweet, feel free to visit: https://dev.twitter.com/overview/api/users
 
