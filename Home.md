@@ -138,7 +138,7 @@ The user filter, as the other filters, will only enable you to collect tweets tw
 
 # How CATS works
 
-# CATS and Twitter's API
+## CATS and Twitter's API
 
 # Want to contribute to CATS ?
 
