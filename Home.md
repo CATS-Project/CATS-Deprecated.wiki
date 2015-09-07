@@ -110,6 +110,32 @@ The user filter, as the other filters, will only enable you to collect tweets tw
 
 #### What information is associated to each tweet ?
 
+#### Corpus filtering
+
+##### By date
+
+##### By keyword
+
+#### Downloading tweets
+
+#### Corpus browsing
+
+##### Vocabulary
+
+##### Tweets
+
+#### Corpus Mining
+
+##### Named-entity recognition
+
+##### Topic modeling
+
+##### Latent Dirichlet Allocation (LDA)
+
+##### Latent Semantic Analysis (LSA)
+
+##### Event detection and tracking
+
 ## Exporting results
 
 # How CATS works
