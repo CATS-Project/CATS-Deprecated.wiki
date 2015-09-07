@@ -116,7 +116,7 @@ All along this section, several screenshots will show what each part of the anal
 
 ### Corpus filtering
 
-Once some tweets are collected, it is possible to analyze them in the analysis dashboard, even before the end of the collection process. However, remember that the data will be update once per day, at midnight, so don't worry if you can't see any evolution in your corpus during the first day.
+Once some tweets are collected, it is possible to analyze them in the analysis dashboard, even before the end of the collection process. However, remember that the data will be updated once per day, at midnight, so don't worry if you can't see any evolution in your corpus during the first day.
 
 #### By date
 
