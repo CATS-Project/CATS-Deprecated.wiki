@@ -136,8 +136,6 @@ The user filter, as the other filters, will only enable you to collect tweets tw
 
 ##### Event detection and tracking
 
-## Exporting results
-
 # How CATS works
 
 ## CATS and Twitter's API
