@@ -76,7 +76,7 @@ Note that to start the collection process, you can only apply ONE of those filte
 
 ## Keyword filter
 
-As mentioned before, the keyword filter enables to collect in real time tweets containing at least one, or more words present in the list of words you enter in this field. Two operators are available for the keyword filter: the "and" operator, and the "or" operator. The "and" operator is represented with a space, and the "or" operator is represented with a ",". So, if you enter "cat cheese Elvis" in your list of keywords, CATS will collect all the tweets containing "cat" and "cheese" and "Elvis" in the same tweet (and yes, I'm sure it's very common!). On the other hand, if you enter "cat,cheese,Elvis" in the keyword field, CATS will collect all the tweets containing either "cat", or "cheese", or "Elvis". It is also possible to combine both operators, and thus if you enter "cat cheese Elvis,moustache", CATS will collect all the tweets containing "cat" and "cheese" and "Elvis", as well as the tweets containing "moustache". In this case the "or" operator (",") serves as a delimitation between the two kinds of tweets that you wish to collect: the ones containing all three words "cat", "cheese" and "Elvis", and the tweets simply containing the word "moustache". 
+As mentioned before, the keyword filter enables to collect in real time tweets containing at least one, or more words present in the list of words you enter in this field. Two operators are available for the keyword filter: the AND operator, and the OR operator. The AND operator is represented with a space, and the OR operator is represented with a ",". So, if you enter "cat cheese Elvis" in your list of keywords, CATS will collect all the tweets containing "cat" and "cheese" and "Elvis" in the same tweet (and yes, we're sure that it's very common!). On the other hand, if you enter "cat,cheese,Elvis" in the keyword field, CATS will collect all the tweets containing either "cat", or "cheese", or "Elvis". It is also possible to combine both operators, and thus if you enter "cat cheese Elvis,moustache", CATS will collect all the tweets containing "cat" and "cheese" and "Elvis", as well as the tweets containing "moustache". In this case the OR operator (",") serves as a delimitation between the two kinds of tweets that you wish to collect: the ones containing all three words "cat", "cheese" and "Elvis", and the tweets simply containing the word "moustache". 
 
 Note that CATS in case insensitive, so here it would also collect the tweets containing "elvis".
 
@@ -106,9 +106,9 @@ The user filter, as the other filters, will only enable you to collect tweets tw
 
 # Tweet analysis dashboard
 
-The goal of this section will be to present the different analysis tools featured in CATS. Some of them are relatively standard, but others are more specific, so a review of all these tools will explain how they work, and how to use them, so that users know exactly what method can best fit their needs, as well as the limitations of some of them. As with other sections, this one will be updated regularly as new features will be implemented in CATS. Our goal is to add new functions with time, in order to regularly provide new tools enabling people to analyze various aspects of their corpora.
+After collecting some tweets, the next thing you will (probably) want to do is analyze those tweets. CATS can also help you do that. The goal of this section will be to present the different analysis tools featured in CATS. Some of them are relatively standard, but others are more specific, so a review of all these tools will explain how they work, and how to use them, so that users know exactly what method can best fit their needs, as well as the limitations of some of them. Whether you want to use the various analysis tools provided by CATS or not, this section will also explain how to download your corpus i a CSV file, so that you can analyze it  with your own tools. As with other sections, this one will be updated regularly as new features will be implemented in CATS. Our goal is to add new functions with time, in order to regularly provide new tools enabling people to analyze various aspects of their corpora.
 
-Once you start collecting tweets with CATS, you will be able to analyze your corpus in real time. Rather, you will _almost_ be able to analyze your corpus in real time... CATS will be updated with the latest composition of the corpus you are collecting everyday at midnight, meaning that you will have to wait a few hours after the very beginning of the collection to be able to play around with the Tweet analysis dashboard.
+Once you start collecting tweets with CATS, you will be able to analyze your corpus in real time. Well, you will _almost_ be able to analyze your corpus in real time... CATS will be updated with the latest composition of the corpus you are collecting everyday at midnight, meaning that you will have to wait a few hours after the very beginning of the collection to be able to play around with the Tweet analysis dashboard.
 
 All along this section, several screenshots will show what each part of the analysis dashboard look like to make it easier for the reader to understand how CATS works.
 
@@ -132,15 +132,39 @@ Before reviewing the different analytic tools present in the analysis dashboard,
 
 Depending on the preferences of each user, not all kinds of meta-data will be available. Thus, if a user decided to disable the geolocation, this information will not appear.
 
-These meta-data will be accessible by CATS users, either through the analysis dashboard itself, or when downloading tweets in a csv file thanks to the function of the same name. This will enable you to analyze your corpora, and sub-corpora with tools other than CATS. Indeed, the "download tweets" option will download the part of your corpus which has been filtered with the "corpus filtering" option, enabling you to easily organize your different sub-corpora in separate files to better search or analyze them. 
+These meta-data will be accessible by CATS users, either through the analysis dashboard itself, or when downloading tweets in a CSV file thanks to the function of the same name. This will enable you to analyze your corpora, and sub-corpora with tools other than CATS. Indeed, the "download tweets" option will download the part of your corpus which has been filtered with the "corpus filtering" option, enabling you to easily organize your different sub-corpora in separate files to better search or analyze them. 
 
-In order for these csv files to be more concise and readable, not all meta-data will be displayed by default. Thus, only the meta-data concerning the name of the user, their screen name, their description, the content of the tweet, the date, geolocation and the language will be displayed by default. In order to have access to the other meta-data, which we call the "advanced meta-data", users will have to manually choose to download them thanks to the "advanced meta-data" box. By doing that, you will download the entire list of meta-data associated to each tweet (there are loads of them, be warned!).
+In order for these CSV files to be more concise and readable, not all meta-data will be displayed by default. Thus, only the meta-data concerning the name of the user, their screen name, their description, the content of the tweet, the date, geolocation and the language will be displayed by default. In order to have access to the other meta-data, which we call the "advanced meta-data", users will have to manually choose to download them thanks to the "advanced meta-data" box. By doing that, you will download the entire list of meta-data (there are loads of them, be warned!) associated to all the tweets corresponding to the filter currently applied by the "corpus filtering" tool.
 
 ## Corpus browsing
 
+The corpus browsing tools enable you to... Well, to browse your corpus ("no! Really?!"). This section features two distinct tools which will help you better understand the composition of your corpus, as well as give you an opportunity to visualize your corpus and sub-corpora before downloading them.
+
 ### Vocabulary
 
+The vocabulary tool lets you see the set of all the terms present in the (sub)corpus, weighted by their frequency. Two options are proposed: you can either visualize the vocabulary, or download it in a CSV file. Before getting in greater details about those two options, it has to be made explicit that the vocabulary tool assigns a score to each term present in the corpus. This score is an IDF (Inverse Document Frequency). To sum up, this score reflects how peculiar each word is inside a corpus. In other words, the IDF scores helps you determine which words are relevant inside each corpus you will filter. 
+
+!!! MORE DETAILED DESCRIPTION OF THE IDF SCORE NEEDED !!!
+
+Thus when visualizing the vocabulary, it will appear as a word cloud DESCRIBE HOW THE VOCABULARY IS ORGANIZED INSIDE THE WORD CLOUD (COLOR? SIZE?).
+
+Note that the word cloud is interactive, and you have the possibility to click on a word, to be redirected to the tweet browsing tool, so that you can see all the tweets containing this word in context.
+
+Of course, it is also possible to download the vocabulary in a CSV file in which you will also have the IDF score of each term.
+
 ### Tweets
+
+The tweet browsing tool functions in a similar way as the "corpus filtering" tool, except that in addition to filtering the corpus (already filtered by the "corpus filtering" tool or not) thanks to the terms you provided, the browsing tool allows you to visualize the selection of tweets:
+
+!!! SCREENSHOT NEEDED !!!
+
+Four meta-data are provided by the visualization tool: the idea of the authors of the different tweets matching your query, the date at which the tweet was emitted, the content of the tweet, and the IDF score of !!! THE IDF SCORE OF WHAT, THE TWEET OR THE WORDS USED FOR THE QUERY? !!!
+
+Also, note that when browsing tweets, if the query consists of a single term, it matches all the tweets containing this term, and if the query consists of several terms, it matches all the tweets in which these terms co-occur. In other words, contrary to the "corpus filtering" tool, the tweets browser only applies an AND operator. So, if your query is composed of "batman trampoline", the tweet browser will only display tweets containing both "batman" AND "trampoline" (which, we're sure, is very frequent too!). Thus, the "corpus filtering" and "tweet browsing" functions are complementary and should enable you to filter your corpora as accurately as you want, at least in terms of the vocabulary itself.
+
+The visualization is also very useful merely as a tool enabling you to take a quick look at your corpus. Indeed, depending on the size of your corpus, downloading can take time, or may you may not want to start storing many different files on your computer, just to realize that your corpus does not correspond to what you expected. The visualization tool can be a way to take a first look at the content of your corpus, or to check whether you collected the data that you need for your study or not. If not, you can delete this corpus, and start collecting a new one immediately without having to download it first.
+
+Once you know that this (sub)corpus suits your needs, you can use the "download" button to get a CSV file with the tweets you filtered, as well a the meta-data displayed through the visualization tool.
 
 ## Corpus Mining
 
