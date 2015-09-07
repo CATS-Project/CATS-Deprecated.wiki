@@ -1,5 +1,5 @@
 * [What is CATS?] (https://github.com/CATS-Project/CATS/wiki#what-is-cats)
-* [How to connect to CATS] (https://github.com/CATS-Project/CATS/wiki#how-to-use-cats)
+* [How to connect to CATS] (https://github.com/CATS-Project/CATS/wiki#how-to-connect-to-cats)
     * [Getting your Twitter OAuth and logging in to CATS] (https://github.com/CATS-Project/CATS/wiki#getting-your-twitter-oauth-and-logging-in-to-cats-a-completer)
     * [What kinds of CATS are there?] (https://github.com/CATS-Project/CATS/wiki#what-kinds-of-cats-are-there)
         * [Lyon-2-hosted CATS] (https://github.com/CATS-Project/CATS/wiki#lyon-2-hosted-cats)
