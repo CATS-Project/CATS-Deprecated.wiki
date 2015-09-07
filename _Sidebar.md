@@ -18,6 +18,7 @@
             * [By date] (https://github.com/CATS-Project/CATS/wiki#by-date)
             * [By keyword] (https://github.com/CATS-Project/CATS/wiki#by-keyword)
         * [Downloading tweets] (https://github.com/CATS-Project/CATS/wiki#downloading-tweets)
+            * [Advanced meta-data] (https://github.com/CATS-Project/CATS/wiki#advanced-meta-data)
         * [Corpus browsing] (https://github.com/CATS-Project/CATS/wiki#corpus-browsing)
             * [Vocabulary] (https://github.com/CATS-Project/CATS/wiki#vocabulary)
             * [Tweets] (https://github.com/CATS-Project/CATS/wiki#tweets)
