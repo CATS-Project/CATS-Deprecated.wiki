@@ -112,9 +112,11 @@ The goal of this section will be to present the different analysis tools feature
 
 Once you start collecting tweets with CATS, you will be able to analyze your corpus in real time. Rather, you will _almost_ be able to analyze your corpus in real time... CATS will be updated with the latest composition of the corpus you are collecting everyday at midnight, meaning that you will have to wait a few hours after the very beginning of the collection to be able to play around with the Tweet analysis dashboard.
 
-All along this section, several screenshots will show what each part of the analysis dashboard look like.
+All along this section, several screenshots will show what each part of the analysis dashboard look like to make it easier for the reader to understand how CATS works.
 
 ### Corpus filtering
+
+Once some tweets are collected, it is possible to analyze them in the analysis dashboard, even before the end of the collection process. However, remember that the data will be update once per day, at midnight, so don't worry if you can't see any evolution in your corpus during the first day.
 
 #### By date
 
