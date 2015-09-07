@@ -114,23 +114,21 @@ Once you start collecting tweets with CATS, you will be able to analyze your cor
 
 All along this section, several screenshots will show what each part of the analysis dashboard look like.
 
-### What information is associated to each tweet ?
-
-Before reviewing the different aspects of the analysis dashboard, it is important to know that when collecting tweets, various information, called meta-data, are stored along with the content of the tweets themselves. Actually, among all the meta data collected, the content of the tweet itself only represents a small proportion of all that is collected. Then, information such as the date when the tweet was published, username of the author, description the user provided, etc, is available. To have a description of all the possible meta-data stored along with each tweet, feel free to visit: https://dev.twitter.com/overview/api/users
-
-Depending on the preferences of each user, not all kinds of meta-data will be available. Thus, if a user decided to disable the geolocation, this information will not appear.
-
-These meta-data will be accessible by CATS users, either through the analysis dashboard itself, or when [downloading tweets](https://github.com/CATS-Project/CATS/wiki#downloading-tweets) (check this section for more details) in a csv file for example to analyze them with tools other than CATS. In order for these csv files to be more concise and readable, not all meta-data will be displayed by default 
-
 ### Corpus filtering
 
 #### By date
 
 #### By keyword
 
-### Downloading tweets
+### Tweets and their meta-data: meta what ?
 
-#### Advanced meta-data
+Before reviewing the different aspects of the analysis dashboard, it is important to know that when collecting tweets, various information, called meta-data, are stored along with the content of the tweets themselves. Actually, among all the meta data collected, the content of the tweet itself only represents a small proportion of all that is collected. Then, information such as the date when the tweet was published, username of the author, description the user provided, etc, is available. To have a description of all the possible meta-data stored along with each tweet, feel free to visit: https://dev.twitter.com/overview/api/users
+
+Depending on the preferences of each user, not all kinds of meta-data will be available. Thus, if a user decided to disable the geolocation, this information will not appear.
+
+These meta-data will be accessible by CATS users, either through the analysis dashboard itself, or when downloading tweets in a csv file thanks to the function of the same name. This will enable you to analyze your corpora, and sub-corpora with tools other than CATS. Indeed, the "download tweets" option will download the part of your corpus which has been filtered with the "corpus filtering" option, enabling you to easily organize your different sub-corpora in separate files to better search or analyze them. 
+
+In order for these csv files to be more concise and readable, not all meta-data will be displayed by default. Thus, only the meta-data concerning the name of the user, their screen name, their description, the content of the tweet, the date, geolocation and the language will be displayed by default. In order to have access to the other meta-data, which we call the "advanced meta-data", users will have to manually choose to download them thanks to the "advanced meta-data" box. By doing that, you will download the entire list of meta-data associated to each tweet (there are loads of them, be warned!).
 
 ### Corpus browsing
 
