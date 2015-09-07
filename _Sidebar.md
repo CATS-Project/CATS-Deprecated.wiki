@@ -14,7 +14,7 @@
         * [User filter] (https://github.com/CATS-Project/CATS/wiki#user-filter)
     * [Tweet analysis dashboard] (https://github.com/CATS-Project/CATS/wiki#tweet-analysis-dashboard)
         * [Corpus filtering] (https://github.com/CATS-Project/CATS/wiki#corpus-filtering)
-        * [Tweets and their meta-data. Meta what?] (https://github.com/CATS-Project/CATS/wiki#tweets-and-their-meta-data-meta-what-)
+        * [Tweets and their meta-data... Meta what?] (https://github.com/CATS-Project/CATS/wiki#tweets-and-their-meta-data-meta-what-)
         * [Corpus browsing] (https://github.com/CATS-Project/CATS/wiki#corpus-browsing)
             * [Vocabulary] (https://github.com/CATS-Project/CATS/wiki#vocabulary)
             * [Tweets] (https://github.com/CATS-Project/CATS/wiki#tweets)
