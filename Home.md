@@ -108,7 +108,7 @@ The user filter, as the other filters, will only enable you to collect tweets tw
 
 ## Tweet analysis dashboard
 
-The goal of this section will be to present the different analysis tools feature in CATS. Some of them are relatively standard, but some of them are more specific, so a review of all these tools will explain how they work, and how to use them, so that users know exactly what method can best fit their needs.
+The goal of this section will be to present the different analysis tools feature in CATS. Some of them are relatively standard, but some of them are more specific, so a review of all these tools will explain how they work, and how to use them, so that users know exactly what method can best fit their needs. As with other sections, this one will be updated regularly as new features are implemented in CATS. Our goal is to add new functions with time, in order to regularly provide new tools enabling people to analyze various aspects of their corpora.
 
 Once you start collecting tweets with CATS, you will be able to analyze your corpus in real time. Rather, you will _almost_ be able to analyze your corpus in real time... CATS will be updated with the latest composition of the corpus you are collecting everyday at midnight, meaning that you will have to wait a few hours after the very beginning of the collection to be able to play around with the Tweet analysis dashboard.
 
