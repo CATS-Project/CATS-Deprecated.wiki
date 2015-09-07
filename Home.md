@@ -112,7 +112,15 @@ The goal of this section will be to present the different analysis tools feature
 
 Once you start collecting tweets with CATS, you will be able to analyze your corpus in real time. Rather, you will _almost_ be able to analyze your corpus in real time... CATS will be updated with the latest composition of the corpus you are collecting everyday at midnight, meaning that you will have to wait a few hours after the very beginning of the collection to be able to play around with the Tweet analysis dashboard.
 
+All along this section, several screenshots will show what each part of the analysis dashboard look like.
+
 ### What information is associated to each tweet ?
+
+Before reviewing the different aspects of the analysis dashboard, it is important to know that when collecting tweets, various information, called meta-data, are stored along with the content of the tweets themselves. Actually, among all the meta data collected, the content of the tweet itself only represents a small proportion of all that is collected. Then, information such as the date when the tweet was published, username of the author, description the user provided, etc, is available. To have a description of all the possible meta-data stored along with each tweet, feel free to visit: https://dev.twitter.com/overview/api/users
+
+Depending on the preferences of each user, not all kinds of meta-data will be available. Thus, if a user decided to disable the geolocation, this information will not appear.
+
+Because of the great am
 
 ### Corpus filtering
 
