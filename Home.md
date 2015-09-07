@@ -122,6 +122,8 @@ Once you start collecting tweets with CATS, you will be able to analyze your cor
 
 ### Downloading tweets
 
+#### Advanced meta-data
+
 ### Corpus browsing
 
 #### Vocabulary
