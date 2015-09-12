@@ -196,7 +196,8 @@ cats.team@mail.com
 
 If you experience a problem using CATS, or if you want to report a bug of any kind, please use the "issue" function provided in Github, and be as specific as possible, so that we can spot the problem and fix it as soon as possible.
 
-As mentioned earlier in this wiki
+As mentioned earlier in this wiki (see the [Lyon-2-hosted CATS](https://github.com/CATS-Project/CATS/wiki#lyon-2-hosted-cats), CATS is open-source and free to use, but if you want to collect tweets using our own server, you will have to contact us in order to get your own credentials. Without these credentials, you will not be able to identify on our servers.
+Thus, if you want to request your own credentials, please contact us using the email address provided above, and give us a brief description of your project (i.e. why you need CATS), your name and affiliation, and we will come back to you as soon as possible to give you the necessary credentials. In case our servers are too busy (if too many people use CATS at the same time to collect tweets), we will tell you how long you would have to wait before being able to start your own collection, so that you can switch to a Self-hosted
 
 # Terms of use and privacy
 
