@@ -29,4 +29,5 @@
 * [Want to report an issue?] (https://github.com/CATS-Project/CATS/wiki#want-to-report-an-issue-)
 * [Terms of use and privacy] (https://github.com/CATS-Project/CATS/wiki#terms-of-use-and-privacy)
 * [Contact] (https://github.com/CATS-Project/CATS/wiki#contact)
+* [References] (https://github.com/CATS-Project/CATS/wiki#references)
 * [Publications] (https://github.com/CATS-Project/CATS/wiki#publications)
