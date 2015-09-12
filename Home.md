@@ -178,7 +178,17 @@ Once you know that this (sub)corpus suits your needs, you can use the "download"
 
 ### Event detection and tracking
 
-In order to analyze the impact that real world events may have on Twitter discussions, CATS provides an event-detection tool enabling to study specific reactions on Twitter triggered by the most influential of these real world events (e.g. the broadcast of a popular TV show, a political event etc...) for users. We use Mention-Anomaly-Based Event Detection (MABED), a statistical method proposed by Guille & Favre (2015, 2014) for the detection of significant events from tweets. CATS thus describes each event it detects with a set of words, a time interval and a score that reflects the magnitude of impact of the event over users.
+In order to analyze the impact that real world events may have on Twitter discussions, CATS provides an event-detection tool enabling to study specific reactions on Twitter triggered by the most influential of these real world events (e.g. the broadcast of a popular TV show, a political event etc...) for users. In other words, event detection highlights discussions intensively focusing on the same topic in a limited time interval. We use Mention-Anomaly-Based Event Detection (MABED), a statistical method proposed by Guille & Favre (2015, 2014) for the detection of significant events from tweets. CATS thus describes each event it detects with a set of words, a time interval and a score that reflects the magnitude of impact of the event over users.
+
+!!! SCREENSHOT NEEDED !!!
+
+The only thing you have to do is give a number of events that you wish CATS to return, and you will be able to "browse" the events, or "download" them. Browsing them will enable you to visualize the time interval during which they were detected. This time interval starts when Twitter users begin actively talking about the event, and ends when this event stops being actively discussed, as shown below:
+
+!!! SCREENSHOT NEEDED !!!
+
+The second information provided by CATS when detecting events is the different topics dealt with inside each event, as you can see on the screenshot above. In fact, these topics are what will enable you to understand what is the center of the attention of Twitter users in this event, as events are never described in one word. For CATS, an event is simply a accumulation of tweets from different users dealing with recurring topics in a short time interval, so the topics reported by CATS are the main topics present in the detected event, and it is up to CATS users to determine what the actual topic was. For some of them, it is pretty straightforward, especially for events linked with sports or TV shows, but for some others it may not be as easy. One current problem with this method is the interference of spam accounts. Indeed, spams accounts on Twitter, which will automatically tweet hundreds of times per day about the same topic to advertize about some product, or simply to attract attention of potential followers, may be considered as specific events by CATS, and may thus be present in your lists of events. However, it is fairly easy to spot them, as when clicking on an event to see the list of tweets related to that very event you will see that these tweets are either all the same, or do not make sense. Also, seeing that in the same event, one single user tweeted many times in a very limited amount of time is probably the sign that this user is actually a spam account.
+
+The other option you have with MABED in CATS, apart from visualizing the events, is to download a CSV file containing the list of events, with their time intervals and associated topics.
 
 # How CATS works
 
@@ -210,7 +220,12 @@ You can also simply contact us to tell us how much you (dis)like CATS, especiall
 
 # References
 
+Guille, A., & Favre, C. (2014). Mention-anomaly-based event detection and tracking in Twitter. In Proceedings of the ieee/acm international conference on advances in social network analysis and mining (p. 375-382).
+
+Guille, A., & Favre, C. (2015). Event detection, tracking and visualization in Twitter: a mention anomaly based approach. Social Network Analysis and Mining, 5(1), 1-18.
+
 # Publications
+
 In this section, we will keep an up-to-date list of all the studies using CATS, so that users can easily be pointed to relevant work, and have an idea of what it is possible to do with CATS. If you are aware of studies which are not listed here, or are yourself a user of CATS in a study that you published, please [contact](https://github.com/CATS-Project/CATS/wiki#contact) us so that we can update this list.
 
 M. Gauthier, A. Guille, A. Deseille, and F. Rico. 2015. "Text Mining and Twitter to Analyze British Swearing Habits". In Proceedings of the 1st International Conference on Twitter for Research.
