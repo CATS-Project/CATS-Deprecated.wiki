@@ -138,7 +138,7 @@ In order for these CSV files to be more concise and readable, not all meta-data 
 
 ## Corpus browsing
 
-The corpus browsing tools enable you to... Well, to browse your corpus ("No! Really?!"). This section features two distinct tools which will help you better understand the composition of your corpus, as well as give you an opportunity to visualize your corpus and sub-corpora before downloading them.
+The corpus browsing tools enable you to... Well, to browse your corpus ("No, really?!"). This section features two distinct tools which will help you better understand the composition of your corpus, as well as give you an opportunity to visualize your corpus and sub-corpora before downloading them.
 
 ### Vocabulary
 
