@@ -178,6 +178,8 @@ Once you know that this (sub)corpus suits your needs, you can use the "download"
 
 ### Event detection and tracking
 
+In order to analyze the impact that real world events may have on Twitter discussions, CATS provides an event-detection tool enabling to study specific reactions on Twitter triggered by the most influential of these real world events (e.g. the broadcast of a popular TV show, a political event etc...) for users. We use Mention-Anomaly-Based Event Detection (MABED), a statistical method proposed by Guille & Favre (2015, 2014) for the detection of significant events from tweets. CATS thus describes each event it detects with a set of words, a time interval and a score that reflects the magnitude of impact of the event over users.
+
 # How CATS works
 
 ## CATS and Twitter's API
@@ -205,6 +207,8 @@ You can also simply contact us to tell us how much you (dis)like CATS, especiall
 =^.^= 
 
 # Terms of use and privacy
+
+# References
 
 # Publications
 In this section, we will keep an up-to-date list of all the studies using CATS, so that users can easily be pointed to relevant work, and have an idea of what it is possible to do with CATS. If you are aware of studies which are not listed here, or are yourself a user of CATS in a study that you published, please [contact](https://github.com/CATS-Project/CATS/wiki#contact) us so that we can update this list.
