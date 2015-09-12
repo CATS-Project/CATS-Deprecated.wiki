@@ -14,7 +14,7 @@ The advantage of CATS is that everything is web-based, meaning that the only thi
 
 The essence of CATS is to be easy to use (and it really is!), however there are certain steps you need to perform before actually being able to use it. Indeed, connecting to Twitter's API requires you to have specific credentials provided by Twitter. The goal of this section is first to teach you how to get those credentials. Then, there are two main ways you can use CATS: as what we call a "Lyon-2-hosted" interface or as a self-hosted interface. Each method has its own advantages and disadvantages, and you need to be aware of those before deciding which method you are going to use, and we will review them in this section as well. Finally, we will explain the different collection methods, and analysis tools at your disposal so that you can understand how to use CATS in the most appropriate way according to your own needs.
 
-## Getting your Twitter OAuth and logging in to CATS (A COMPLETER)
+## Getting your Twitter OAuth and logging in to CATS 
 
 Before using CATS to collect tweets through Twitter's API, you must be able to connect to it with specific access tokens with which you will be able to use OAuth. OAuth is an authentication protocol that allows users to approve application to act on their behalf without sharing their password (for more information concerning the exact way in which OAuth works, feel free to visit http://oauth.net/). 
 
@@ -189,6 +189,14 @@ Once you know that this (sub)corpus suits your needs, you can use the "download"
 If you experience a bug with CATS, or feel like a new feature could be added to the interface, feel free to post it in the "Issues" section, on the right hand side of this wiki. Before submitting the issue, try to see if you can reproduce it. When submitting the issue, be as descriptive as possible of the bug, as the more accurate you will be, the better we will be able to spot and fix it. Please only use the "Issues" section to report bugs, problems, or new features that you feel could be useful to many people. Do not use this section to ask questions. If you have any question, or if you would like to know more about any feature of CATS, please [contact](https://github.com/CATS-Project/CATS/wiki#contact) us and ask your question directly.
 
 # Contact
+
+Whether you want to request access to CATS, or if you have any question regarding the interface (including aspects of the wiki which would seem unclear), feel free to contact us at:
+
+cats.team@mail.com
+
+If you experience a problem using CATS, or if you want to report a bug of any kind, please use the "issue" function provided in Github, and be as specific as possible, so that we can spot the problem and fix it as soon as possible.
+
+As mentioned earlier in this wiki
 
 # Terms of use and privacy
 
