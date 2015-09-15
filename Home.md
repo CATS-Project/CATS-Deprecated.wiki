@@ -22,19 +22,19 @@ So, to get your own access tokens, you first have to have a Twitter account. If 
 
 Once you logged-in to your (newly created) Twitter account, the next thing you have to do is to create an application on the Twitter Developer Site at https://dev.twitter.com/apps. Once it is created, in your new application's options, you should see a tab called "Key and Access Tokens", on which you will see your "Consumer Key", your "Consumer Secret", your "Access Token", and "Access Token Secret"; these are the access tokens you will need to connect to Twitter's API with CATS. Keep them a secret, they should never be made publicly available.
 
+Once you got your access tokens, you will be asked to enter them the first time you will log into CATS.
+
+!!! SCREENSHOT NEEDED !!!
+
+You only have to enter them once, they will be saved for the entire collection process. After entering your access tokens, you will have to enter the CATS credentials related to your CATS account. These are either provided by us if you're using the Lyon-2-hosted version of CATS, or by you if you're using the self-hosted. Once this is done, you're settled, and you can start using CATS to do cool things! ; )
+
+!!! SCREENSHOT NEEDED !!!
+
 ## What kinds of CATS are there?
 
 Now that you have your access tokens ready to use, you have to choose the kind of CATS you are going to use. As we mentioned earlier, there are at the moment two versions of CATS. One version which will be hosted by the servers of the university of Lyon 2, and one version which will be hosted by your own server. Why would you go through the trouble of hosting your own server running CATS you may ask? Because both versions of CATS do not have the same advantages, and both have some limitations that we will review in the next two sections. What you have to understand though, is that both versions of CATS will be using the same interface. In other words, if you want to go from a version of CATS hosted by Lyon to a version hosted by one of your own servers, there will be no learning curve, they will be both identical. What changes simply is the person/organization hosting the server running CATS, that's it, but we will come back to that in greater details in the next section.
  
 ### Lyon-2-hosted CATS
-
-WE HAVE TO EXPLAIN HOW TO ENTER ONE'S CONSUMER KEYS AND SECRETS FOR BOTH VERSIONS OF CATS.
-
-Firt time you launch CATS, screen with consumer keys and secrets
-
-!!! SCREENSHOT NEEDED !!!
-
-Then enter the credentials, either provided by us or by you depending ion whther this is the self hosted or Lyon 2 hosted version
 
 As mentioned above, this version of CATS will be hosted on our servers, meaning that you will connect to CATS from your personal computer, send your requests to our server, and then it will take care of the rest, without you having to worry about anything. You will be able to monitor the progress of your collection of tweets in real time, and do all the kinds of analyses you wish from your own computer, but taking advantage of the power of our servers. In other words, if for your analyses you would need to process hundreds of millions of tweets with a very old computer, it may take a very long time, so the advantage of this method is that since everything is taken care by the servers in Lyon, you will not be limited by the power of your computer. That is the main advantage of using the Lyon-2-hosted version of CATS, as you will not depend on the resources of your computer for the collection, and the analyses of your data. 
 
@@ -174,6 +174,8 @@ The visualization is also very useful merely as a tool enabling you to take a qu
 Once you know that this (sub)corpus suits your needs, you can use the "download" button to get a CSV file with the tweets you filtered, as well a the meta-data displayed through the visualization tool.
 
 ## Corpus Mining
+
+This section will introduce you to the corpus mining tools provided by CATS. These tools can be considered as more advanced mining techniques which will enable you to analyze your corpora in different ways, presented below.
 
 ### Named-entity recognition
 
